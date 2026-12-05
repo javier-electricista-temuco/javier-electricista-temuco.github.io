@@ -21,6 +21,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Javier, electricista en Temuco y Padre Las Casas">
   <meta name="twitter:card" content="summary_large_image">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-CgimQzZW57LD1QF04qlbv4qS8EDfXKxas81hpUZda50=' 'sha256-zc8nwZsRjLjUDNWYSEcS7M8DElEIRqCP46qOHRte0V8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fuentes/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fuentes/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -501,7 +503,7 @@
             </fieldset>
             <div>
               <label class="mensaje__label" for="detalle">Cuéntame brevemente <span>(opcional)</span></label>
-              <textarea id="detalle" name="detalle" rows="3" placeholder="Ej.: el diferencial salta cuando prendo el horno."></textarea>
+              <textarea id="detalle" name="detalle" rows="3" maxlength="500" placeholder="Ej.: el diferencial salta cuando prendo el horno."></textarea>
             </div>
             <button type="submit" class="btn btn--signal btn--full">
               <svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Abrir WhatsApp
